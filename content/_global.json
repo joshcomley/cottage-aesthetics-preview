@@ -67,7 +67,7 @@
     {
       "closed": false,
       "day": "Tuesday",
-      "value": "11:00 – 19:00"
+      "value": "11:00 – 18:00"
     },
     {
       "closed": true,
@@ -87,7 +87,7 @@
     {
       "closed": false,
       "day": "Saturday",
-      "value": "11:00 – 16:00"
+      "value": "11:00 – 15:00"
     },
     {
       "closed": true,
