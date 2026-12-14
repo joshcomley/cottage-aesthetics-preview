@@ -104,6 +104,13 @@ wixy repo decisions/00126 for the full design and this repo's own
   recorded in the chat before it's added to this repo — never add such
   content speculatively, or pull it in from a draft/demo source without that
   sign-off.
+- **Never put review notes, draft banners or "Purdi to check this" text into
+  page templates or content.** The owner reviews every change in Wixy's
+  Review & publish screen (Changes / Before / After / List), which is the
+  review surface. In-page notes (the old `draftFlag` / `.draft-flag` boxes)
+  confused her, sat in the editor for months, and once reached the public
+  site (wixy decisions/00218); all were removed 2026-12-14. Put questions for
+  her in the chat or a PR description instead.
 
 ## Images
 
